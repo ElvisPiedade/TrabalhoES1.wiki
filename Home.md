@@ -2,7 +2,7 @@
  - [Documento de Visão](./Documento-de-Visão)
  - [Glossário](./glossário)
  - [Diagramas](./diagrama-caso-de-uso)
- - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
+ - [Regras de Negócio e Mensagens do Sistema](./Regras-de-Negócio-e-Mensagens-do-Sistema)
  - [Protótipos](./prototipos)
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
